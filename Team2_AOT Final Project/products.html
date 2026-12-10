@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products | Foldwell Home</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./index.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="products.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="foldwell-logo.png" alt="Foldwell Home Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Products
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="./products.html">Products</a>
+                                    </li>
+                                <li>
+                                    <a class="dropdown-item" href="./quiz.html">Coupon Quiz</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About Us</a>
+                        </li>
+                    </ul>
+                <form class="d-flex" action="./products.html" method="GET">
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Search products..."
+                        aria-label="Search">
+                    <button class="btn btn-outline-dark" type="submit">
+                        Search
+                    </button>
+                </form>
+                <details id="header-cart" class="position-relative ms-lg-3 my-2">
+                <summary class="btn btn-outline-dark bg-white">
+                    <i class="bi bi-cart3" aria-hidden="true"></i>
+                    Cart (<span id="header-cart-count">0</span>)
+                </summary>
+                    <div class="position-absolute end-0 mt-2 p-3 bg-white border   rounded shadow"style="width: min(260px, 85vw); z-index: 1050;">
+                        <h2 class="h6">Your Cart</h2>
+                        <ul id="header-cart-items" class="list-unstyled mb-0"></ul>
+                    </div>
+                    <p id="product-cart-message" role="status"></p>
+                </details>
+                <div class="coupon-area">
+                    <input type="text" placeholder="Enter coupon code">
+                    <button>Apply</button>
+                </div>
+            </div>
+        </nav>
+
+        <main class="products-page">
+
+          <section class="products-intro" id="products">
+            <h1>Our Products</h1>
+            <p>Find furniture for dorms, studios, and first apartments.</p>
+          </section>
+
+          <div class="products-grid">
+
+            <article class="product-card">
+              <img src="white-nightstand.jpg" alt="White nightstand">
+              <h2>White Nightstand</h2>
+              <p>Keep your bedtime essentials close by.</p>
+              <p><strong>$49.99</strong></p>
+              <button type="button">Add to Cart</button>
+            <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="blue-armchair.jpg" alt="Light blue armchair">
+              <h2>Light Blue Armchair</h2>
+              <p>Create a cozy reading corner.</p>
+              <p><strong>$89.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="white-writing-desk.jpg" alt="White writing desk">
+              <h2>White Writing Desk</h2>
+              <p>Set up a study spot in a small room.</p>
+              <p><strong>$74.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./storage-cube.jpg" alt="Storage cube">
+              <h2>Storage Cube</h2>
+              <p>Keep books, shoes, and everyday essentials organized in a compact cube that fits neatly beside a desk or bed.</p>
+              <p><strong>$24.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./twinbed1.jpg" alt="Twin bed">
+              <h2>Twin Bed</h2>
+              <p>Make the most of a small bedroom with a twin bed that leaves room for a desk, dresser, or extra storage.</p>
+              <p><strong>$159.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./compact-sleeper-sofa.jpg" alt="Compact sleeper sofa">
+              <h2>Compact Sleeper Sofa</h2>
+              <p>Use it as a sofa during the day and turn it into a bed for overnight guests.</p>
+              <p><strong>$39.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./narrow-shoe-rack.jpg" alt="Narrow shoe rack">
+              <h2>Narrow Shoe Rack</h2>
+              <p>Keep everyday shoes organized by the door or inside a small closet. Fold the rack flat when you need the space back.</p>
+              <p><strong>$19.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./over-the-door-organizer.jpg" alt="Over the door organizer">
+              <h2>Over-the-Door Organizer</h2>
+              <p>Hang it over a closet or bedroom door to keep accessories, toiletries, and everyday essentials within reach without using floor space.</p>
+              <p><strong>$16.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./folding-dining-chair.jpg" alt="Folding dining chair">
+              <h2>Folding Dining Chair</h2>
+              <p>Pull up an extra seat when friends come over, then fold it flat and tuck it away to free up floor space.</p>
+              <p><strong>$29.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./stackable-pine-bed.jpg" alt="Stackable pine bed">
+              <h2>Stackable Pine Bed</h2>
+              <p>Stack the two frames to save floor space, or separate them into two beds when you have an overnight guest.</p>
+              <p><strong>$219.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./compact-white-wardrobe.jpg" alt="White wardrobe">
+              <h2>Compact White Wardrobe</h2>
+              <p>Keep clothes organized and out of sight in a two-door wardrobe that adds closet space to a small bedroom.</p>
+              <p><strong>$149.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./entryway-storage-bench.jpg" alt="Entryway storage bench">
+              <h2>Entryway Storage Bench</h2>
+              <p>Sit down to put on your shoes, then tuck them on the shelf underneath to keep your entryway clear.</p>
+              <p><strong>$59.99</strong></p>
+              <button type="button">Add to Cart</button>
+              <div class="rating">
+              <h5>Rate This Product</h5>
+              <div class="stars">
+                <input type="radio" name="rating-product1" id="p1-star5" value="5">
+                <label for="p1-star5">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star4" value="4">
+                <label for="p1-star4">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star3" value="3">
+                <label for="p1-star3">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star2" value="2">
+                <label for="p1-star2">★</label>
+
+                <input type="radio" name="rating-product1" id="p1-star1" value="1">
+                <label for="p1-star1">★</label>
+              </div>
+            </div>
+            </article>
+          </div>
+        </main>
+    <footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h3>Foldwell Home</h3>
+                <p>Small Space. Big Needs.</p>
+                <p>Helping you turn small, temporary spaces into places that feel like home.</p>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            <div class="col-md-4">
+                <h4>Follow Us</h4>
+                <p>@foldwell_home</p>
+                <div class="social-icons">
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-pinterest"></i>
+                    <i class="bi bi-facebook"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-contact-section">
+            <div class="row g-4 align-items-center">
+
+                <div class="col-md-5">
+                    <h4>Contact Customer Support</h4>
+                    <p>
+                        Have a question, suggestion, or complaint?
+                        Send us a message and let us know how we can help.
+                    </p>
+                </div>
+
+                <div class="col-md-7">
+                    <form action="#" method="get">
+                        <div class="mb-3">
+                            <label for="customer-email" class="form-label">
+                                Your Email
+                            </label>
+                            <input type="email" id="customer-email"
+                                class="form-control"
+                                placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="customer-message" class="form-label">
+                                Your Message
+                            </label>
+                            <textarea id="customer-message"
+                                class="form-control" rows="3"
+                                placeholder="Describe your question or concern..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn contact-btn">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Foldwell Home. All Rights Reserved.</p>
+        </div>
+    </div>
+    </footer>
+
+  <script>
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+//saves info for browser, retrieves prev saved cart, saved info into javadata, creates empty cart if nothing has been saved yet
+  let buttons = document.querySelectorAll(".product-card button");
+
+  function updateCart() {
+      let total = 0;
+
+      cart.forEach(function(item) {
+          total += item.quantity;
+      });
+//updating the cart, calculates the number displayed in your navbar
+      document.getElementById("header-cart-count").textContent = total;
+
+      let cartItems = document.getElementById("header-cart-items");
+      cartItems.innerHTML = "";
+
+      cart.forEach(function(item, index) {
+          cartItems.innerHTML +=
+              "<li>" + item.name + " x " + item.quantity +
+              ' <button onclick="removeItem(' + index + ')">Remove</button></li>';
+      });
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+  }
+
+  function removeItem(index) {
+      cart.splice(index, 1);
+      updateCart();
+  }
+//identifies which product and removes from cart, refreshes number
+  buttons.forEach(function(button) {
+      button.addEventListener("click", function() {
+          let product = button.parentElement;
+          let name = product.querySelector("h2").textContent;
+//detects when some1 clicks and finds the product card/name
+          let existing = cart.find(function(item) {
+              return item.name === name;
+          });
+
+          if (existing) {
+              existing.quantity++;
+          } else {
+              cart.push({name: name, quantity: 1});
+          }
+//this just checks if the product is already in the cart
+          updateCart();
+      });
+  });
+
+  updateCart();
+
+  
+  </script>
+</body>
+</html>

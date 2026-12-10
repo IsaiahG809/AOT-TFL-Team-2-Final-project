@@ -1,0 +1,419 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #354b5e;
+    background-color: #adcce7;
+    margin: 0;
+}
+
+.navbar {
+    background-color: #68839c;
+    padding: 18px 0;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: #29465b;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+}
+
+.navbar .btn-outline-success {
+    background-color: #365b78;
+    color: white;
+    border: 1px solid #365b78;
+}
+
+.navbar .btn-outline-success:hover {
+    background-color: #29465b;
+    color: white;
+    border-color: #29465b;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #354b5e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #6b9bbd;
+}
+
+.nav-links .nav-button {
+    background-color: #365b78;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.nav-links .nav-button:hover {
+    background-color: #29465b;
+    color: white;
+}
+
+.products-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    color: #303842;
+}
+
+.products-intro {
+    text-align: center;
+    padding: 20px 0 35px;
+    margin-bottom: 15px;
+}
+
+.products-intro h1 {
+    color: #29465b;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.products-intro p {
+    color: #718394;
+    font-size: 17px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.product-card {
+    height: 100%;
+    border: 1px solid #dce6ed;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    text-align: center;
+    padding: 16px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    background-color: white;
+}
+
+.product-card h2 {
+    font-size: 19px;
+    color: #29465b;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.product-card p {
+    color: #718394;
+    line-height: 1.5;
+}
+
+.product-card strong {
+    color: #29465b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product-card button {
+    display: inline-block;
+    background-color: #365b78;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.product-card button:hover {
+    background-color: #29465b;
+}
+
+.footer {
+    background-color: #29465b;
+    color: white;
+    padding: 45px 0 15px;
+}
+
+.footer h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer h4 {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #dce6ed;
+    line-height: 1.6;
+}
+
+.footer a {
+    display: block;
+    color: #dce6ed;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #61798b;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    text-align: center;
+    margin: 0;
+}
+
+.footer-contact-section {
+    background-color: #365b78;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+
+.footer-contact-section h4 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.footer-contact-section p {
+    color: #dce6ed;
+    line-height: 1.7;
+}
+
+.footer-contact-section .form-label {
+    color: white;
+    font-weight: bold;
+}
+
+.footer-contact-section .form-control {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.footer-contact-section .contact-btn {
+    background-color: #adcce7;
+    color: #29465b;
+    border: none;
+    padding: 10px 22px;
+    font-weight: bold;
+}
+
+.footer-contact-section .contact-btn:hover {
+    background-color: white;
+    color: #29465b;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+    font-size: 23px;
+}
+
+/* our "it" */
+
+#header-cart-items button {
+    background-color: #c97979;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#header-cart-items button:hover {
+    background-color: #b45e5e;
+}
+
+.product-card img {
+    transition: transform 0.3s ease;
+}
+
+.product-card img:hover {
+    transform: scale(1.08);
+}
+
+.rating {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.rating h3 {
+    color: #29465b;
+}
+
+.stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    font-size: 35px;
+}
+
+.stars input {
+    display: none;
+}
+
+.stars label {
+    color: #ccc;
+    cursor: pointer;
+}
+
+.stars label:hover,
+.stars label:hover ~ label,
+.stars input:checked ~ label {
+    color: #f5b301;
+}
+
+
+.this-or-that {
+    background-color: #dceaf5;
+    padding: 45px 25px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.this-or-that h2 {
+    color: #29465b;
+    font-size: 32px;
+}
+
+.this-or-that > p {
+    color: #718394;
+    margin-bottom: 35px;
+}
+
+.voting-round {
+    margin: 35px auto;
+}
+
+.voting-round h3 {
+    color: #29465b;
+    margin-bottom: 20px;
+}
+
+.voting-options {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.vote-card {
+    background-color: white;
+    padding: 15px;
+    width: 230px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.vote-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+}
+
+.vote-card input {
+    margin-bottom: 10px;
+}
+
+.vote-card h4 {
+    color: #29465b;
+}
+
+.vote-card p {
+    color: #365b78;
+    font-weight: bold;
+}
+
+.vote-card:has(input:checked) {
+    border-color: #365b78;
+    background-color: #edf6fc;
+}
+
+.poll-results {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.coupon-popup {
+    background-color: white;
+    border: 2px solid #68839c;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    max-width: 400px;
+    margin: 30px auto;
+    color: #354b5e;
+}
+
+.coupon-code {
+    background-color: #adcce7;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.coupon-code h3 {
+    letter-spacing: 3px;
+    margin: 5px;
+}
+
+.coupon-area input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.coupon-area button {
+    padding: 8px 12px;
+    background-color: #354b5e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.coupon-area button:hover {
+    background-color: #29465b;
+}
+
+html {
+    scroll-behavior: smooth;
+}

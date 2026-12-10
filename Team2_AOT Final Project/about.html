@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About Us | Foldwell Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./about.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="foldwell-logo.png" alt="Foldwell Home Logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Products
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="./products.html">Products</a>
+                                    </li>
+                                <li>
+                                    <a class="dropdown-item" href="./quiz.html">Coupon Quiz</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./about.html">About Us</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" action="./products.html" method="GET">
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Search products..."
+                        aria-label="Search">
+                    <button class="btn btn-outline-dark" type="submit">
+                        Search
+                    </button>
+                </form>
+
+                <details id="header-cart" class="position-relative ms-lg-3 my-2">
+
+                    <summary class="btn btn-outline-dark bg-white">
+                        <i class="bi bi-cart3"></i>
+                        Cart (<span id="header-cart-count">0</span>)
+                    </summary>
+
+                    <div class="position-absolute end-0 mt-2 p-3 bg-white border rounded shadow"
+                        style="width: min(260px, 85vw); z-index: 1050;">
+
+                        <h2 class="h6">Your Cart</h2>
+                        <ul id="header-cart-items" class="list-unstyled mb-0"></ul>
+
+                    </div>
+
+                    <p id="product-cart-message" role="status"></p>
+
+                </details>
+
+            </div>
+        </div>
+    </nav>
+
+    <main class="about-main">
+
+        <section class="about-section">
+
+            <div class="about-hero">
+
+                <img src="darklogo.png" alt="Foldwell Home Logo">
+
+                <div>
+                    <h1><b>About Foldwell Home</b></h1>
+
+                    <p>
+                        Foldwell Home is a furniture website created by our team.
+                        We wanted to make it easy to find furniture for everyday spaces,
+                        from a desk for a small bedroom to a dining table with room for everyone.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mission">
+
+                <h2><b>Our Mission</b></h2>
+
+                <p>
+                    Our goal is to make furniture shopping simple and help people
+                    find comfortable and practical furniture for their homes.
+                </p>
+
+            </div>
+
+            <div class="tfl-section">
+
+                <img src="aot.png" alt="Tech Flex Leaders Logo">
+
+                <p>
+                    Foldwell Home was created as part of the Tech Flex Leaders America on Tech
+                    Program, where we develop technology skills through hands on projects.
+                </p>
+
+            </div>
+
+            <div class="team-section">
+
+                <h2><b>Meet Our Team</b></h2>
+
+                <ul class="team">
+                    <li>Isaiah Gonzalez</li>
+                    <li>Steven Lin</li>
+                    <li>Tianna Brown</li>
+                    <li>Mithila Tanisha</li>
+                    <li>Elija Parvin</li>
+                </ul>
+
+            </div>
+
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <h3>Foldwell Home</h3>
+
+                    <p>Small Space. Big Needs.</p>
+
+                    <p>
+                        Helping you turn small, temporary spaces into
+                        places that feel like home.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About Us</a>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h4>Follow Us</h4>
+
+                    <p>@foldwell_home</p>
+
+                    <div class="social-icons">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-pinterest"></i>
+                        <i class="bi bi-facebook"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <div class="row g-4 align-items-center">
+
+                    <div class="col-md-5">
+
+                        <h4>Contact Customer Support</h4>
+
+                        <p>
+                            Have a question, suggestion, or complaint?
+                            Send us a message and let us know how we can help.
+                        </p>
+
+                    </div>
+
+
+                    <div class="col-md-7">
+
+                        <form action="#" method="get">
+
+                            <div class="mb-3">
+
+                                <label for="customer-email" class="form-label">
+                                    Your Email
+                                </label>
+
+                                <input type="email" id="customer-email"
+                                    class="form-control"
+                                    placeholder="Enter your email" required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="customer-message" class="form-label">
+                                    Your Message
+                                </label>
+
+                                <textarea id="customer-message"
+                                    class="form-control" rows="3"
+                                    placeholder="How can we help you?"
+                                    required></textarea>
+
+                            </div>
+
+
+                            <button type="submit" class="btn contact-btn">
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+
+                <p>© 2026 Foldwell Home. All Rights Reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

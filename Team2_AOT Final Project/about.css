@@ -1,0 +1,212 @@
+body {
+    background-color: #adcce7;
+    color: #354b5e;
+    font-family: Arial, sans-serif;
+}
+
+.about-main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.about-section {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.about-section h1,
+.about-section h2 {
+    color: #29465b;
+}
+
+.about-section h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about-section h2 {
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    line-height: 1.7;
+}
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #e5f1f8;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.about-hero img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+.mission {
+    background-color: #adcce7;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.tfl-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #e5f1f8;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.tfl-section img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.tfl-section p {
+    margin-bottom: 0;
+}
+
+.team-section {
+    margin-top: 30px;
+}
+
+.team {
+    padding: 0;
+    margin-top: 15px;
+}
+
+.team li {
+    background-color: #adcce7;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    list-style: none;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #365b78;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    background-color: #68839c;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+}
+
+.footer {
+    background-color: #29465b;
+    color: white;
+    padding: 45px 0 15px;
+}
+
+.footer h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer h4 {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #dce6ed;
+    line-height: 1.6;
+}
+
+.footer a {
+    display: block;
+    color: #dce6ed;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+    font-size: 23px;
+}
+
+.footer-contact {
+    background-color: #365b78;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+
+.footer-contact .form-label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: white;
+}
+
+.footer-contact .form-control {
+    border: 1px solid #dce6ed;
+    border-radius: 6px;
+    padding: 11px;
+    font-size: 14px;
+    background-color: white;
+}
+
+.footer-contact .form-control:focus {
+    border-color: #adcce7;
+    box-shadow: 0 0 5px rgba(173, 204, 231, 0.5);
+}
+
+.contact-btn {
+    background-color: #adcce7;
+    color: #29465b;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background-color: #e5f1f8;
+    color: #29465b;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #61798b;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+html {
+    scroll-behavior: smooth;
+}

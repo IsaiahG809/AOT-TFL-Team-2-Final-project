@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Coupon Quiz | Foldwell Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./index.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="quiz.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="foldwell-logo.png" alt="Foldwell Home Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Products
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="./products.html">Products</a>
+                                    </li>
+                                <li>
+                                    <a class="dropdown-item" href="./quiz.html">Coupon Quiz</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About Us</a>
+                        </li>
+                    </ul>
+                <form class="d-flex" action="./products.html" method="GET">
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Search products..."
+                        aria-label="Search">
+                    <button class="btn btn-outline-dark" type="submit">
+                        Search
+                    </button>
+                </form>
+                <details id="header-cart" class="position-relative ms-lg-3 my-2">
+                <summary class="btn btn-outline-dark bg-white">
+                    <i class="bi bi-cart3" aria-hidden="true"></i>
+                    Cart (<span id="header-cart-count">0</span>)
+                </summary>
+                    <div class="position-absolute end-0 mt-2 p-3 bg-white border   rounded shadow"style="width: min(260px, 85vw); z-index: 1050;">
+                        <h2 class="h6">Your Cart</h2>
+                        <ul id="header-cart-items" class="list-unstyled mb-0"></ul>
+                    </div>
+                    <p id="product-cart-message" role="status"></p>
+                </details>
+                <div class="coupon-area">
+                    <input type="text" placeholder="Enter coupon code">
+                    <button>Apply</button>
+                </div>
+            </div>
+        </nav>
+    
+    <section class="this-or-that" id="coupon-quiz">
+        <h2>THIS OR THAT?</h2>
+        <p>Help us decide! Choose your favorite Foldwell Home product.</p>
+
+        <div class="voting-round">
+            <h3>Round 1: Choose Your Favorite</h3>
+            <div class="voting-options">
+                <label class="vote-card">
+                    <input type="radio" name="round1">
+                    <img src="blue-armchair.jpg" alt="Light blue armchair">
+                    <h4>Light Blue Armchair</h4>
+                    <p>$89.99</p>
+                </label>
+
+                <label class="vote-card">
+                    <input type="radio" name="round1">
+                    <img src="./compact-sleeper-sofa.jpg" alt="Compact sleeper sofa">
+                    <h4>Compact Sleeper Sofa</h4>
+                    <p>$39.99</p>
+                </label>
+            </div>
+        </div>
+
+        <div class="voting-round">
+            <h3>Round 2: Which Would You Buy?</h3>
+            <div class="voting-options">
+                <label class="vote-card">
+                    <input type="radio" name="round2">
+                    <img src="./stackable-pine-bed.jpg" alt="Stackable pine bed">
+                    <h4>Stackable Pine Bed</h4>
+                    <p>$219.99</p>
+                </label>
+
+                <label class="vote-card">
+                    <input type="radio" name="round2">
+                    <img src="./twinbed1.jpg" alt="Twin bed">
+                    <h4>Twin Bed</h4>
+                    <p>$159.99</p>
+                </label>
+            </div>
+        </div>
+
+        <div class="voting-round">
+            <h3>Round 3: Best Storage Option?</h3>
+            <div class="voting-options">
+                <label class="vote-card">
+                    <input type="radio" name="round3">
+                    <img src="compact-white-wardrobe.jpg" alt="White wardrobe">
+                    <h4>Compact White Wardrobe</h4>
+                    <p>$149.99</p>
+                </label>
+
+                <label class="vote-card">
+                    <input type="radio" name="round3">
+                    <img src="entryway-storage-bench.jpg" alt="Entryway storage bench">
+                    <h4>Entryway Storage Bench</h4>
+                    <p>$59.99</p>
+                </label>
+            </div>
+        </div>
+
+        <p id="quiz-message">Complete all 3 rounds to unlock your reward!</p>
+
+        <button id="unlock-button" onclick="unlockCoupon()">
+            Unlock My Coupon
+        </button>
+
+        <div class="coupon-popup" id="coupon-popup" style="display: none;">
+            <h2>🎉 Congratulations!</h2>
+            <p>Thanks for completing our quiz!</p>
+
+            <div class="coupon-code">
+                <h3 id="coupon-text">TFL10</h3>
+            </div>
+
+            <p>Use this code at checkout for 10% off!</p>
+
+            <button onclick="copyCoupon()">Copy Coupon</button>
+            <p id="copy-message"></p>
+        </div>
+
+    </section>
+
+<script>
+
+function unlockCoupon() {
+
+    var round1 = document.querySelector('input[name="round1"]:checked');
+    var round2 = document.querySelector('input[name="round2"]:checked');
+    var round3 = document.querySelector('input[name="round3"]:checked');
+//these check whether the person chooses an answer in each round
+    if (round1 && round2 && round3) {
+//if all 3 are answered everything below this runs
+        document.getElementById("coupon-popup").style.display = "block";
+//this what actually reveals the coupon
+        document.getElementById("quiz-message").innerHTML =
+            "You completed all 3 rounds!";
+
+        document.getElementById("unlock-button").style.display = "none";
+//hides unlock button aftger the person finishes quiz
+    } else {
+
+        document.getElementById("quiz-message").innerHTML =
+            "Please answer all 3 rounds first!";
+//this is if the conditions are false
+    }
+
+}
+function copyCoupon() {
+    navigator.clipboard.writeText("TFL10");
+    document.getElementById("copy-message").innerHTML =
+        "Coupon copied successfully!";
+}
+//this copies the code to the clipboard & changes the text to confirm
+</script>
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h3>Foldwell Home</h3>
+                    <p>Small Space. Big Needs.</p>
+                    <p>Helping you turn small, temporary spaces into places that feel like home.</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About Us</a>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Follow Us</h4>
+                    <p>@foldwell_home</p>
+                    <div class="social-icons">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-pinterest"></i>
+                        <i class="bi bi-facebook"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-contact-section">
+                <div class="row g-4 align-items-center">
+
+                    <div class="col-md-5">
+                        <h4>Contact Customer Support</h4>
+                        <p>
+                            Have a question, suggestion, or complaint?
+                            Send us a message and let us know how we can help.
+                        </p>
+                    </div>
+
+                    <div class="col-md-7">
+                        <form action="#" method="get">
+                            <div class="mb-3">
+                                <label for="customer-email" class="form-label">
+                                    Your Email
+                                </label>
+                                <input type="email" id="customer-email"
+                                    class="form-control"
+                                    placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="customer-message" class="form-label">
+                                    Your Message
+                                </label>
+                                <textarea id="customer-message"
+                                    class="form-control" rows="3"
+                                    placeholder="Describe your question or concern..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn contact-btn">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Foldwell Home. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>

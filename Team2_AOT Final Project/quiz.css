@@ -1,0 +1,283 @@
+
+.this-or-that {
+    background-color: #dceaf5;
+    padding: 45px 25px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.this-or-that h2 {
+    color: #29465b;
+    font-size: 32px;
+}
+
+.this-or-that > p {
+    color: #718394;
+    margin-bottom: 35px;
+}
+
+.voting-round {
+    margin: 35px auto;
+}
+
+.voting-round h3 {
+    color: #29465b;
+    margin-bottom: 20px;
+}
+
+.voting-options {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.vote-card {
+    background-color: white;
+    padding: 15px;
+    width: 230px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.vote-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+}
+
+.vote-card input {
+    margin-bottom: 10px;
+}
+
+.vote-card h4 {
+    color: #29465b;
+}
+
+.vote-card p {
+    color: #365b78;
+    font-weight: bold;
+}
+
+.vote-card:has(input:checked) {
+    border-color: #365b78;
+    background-color: #edf6fc;
+}
+
+.poll-results {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.coupon-popup {
+    background-color: white;
+    border: 2px solid #68839c;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    max-width: 400px;
+    margin: 30px auto;
+    color: #354b5e;
+}
+
+.coupon-code {
+    background-color: #adcce7;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.coupon-code h3 {
+    letter-spacing: 3px;
+    margin: 5px;
+}
+
+.coupon-area input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+.coupon-area button {
+    padding: 8px 12px;
+    background-color: #354b5e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.coupon-area button:hover {
+    background-color: #29465b;
+}
+
+
+#unlock-button {
+    background-color: #354b5e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#unlock-button:hover {
+    background-color: #68839c;
+}
+
+#quiz-message {
+    color: #29465b;
+    font-weight: bold;
+    margin: 25px;
+}
+
+#coupon-popup {
+    display: none;
+}
+
+.coupon-popup button {
+    background-color: #354b5e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.coupon-popup button:hover {
+    background-color: #68839c;
+}
+
+.footer {
+    background-color: #29465b;
+    color: white;
+    padding: 45px 0 15px;
+}
+
+.footer h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer h4 {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #dce6ed;
+    line-height: 1.6;
+}
+
+.footer a {
+    display: block;
+    color: #dce6ed;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+    font-size: 23px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #61798b;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: none;
+}
+
+.footer-contact-section {
+    background-color: #365b78;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+
+.footer-contact-section h4 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.footer-contact-section p {
+    color: #dce6ed;
+    line-height: 1.7;
+}
+
+.footer-contact-section .form-label {
+    color: white;
+    font-weight: bold;
+}
+
+.footer-contact-section .form-control {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.footer-contact-section .contact-btn {
+    background-color: #adcce7;
+    color: #29465b;
+    border: none;
+    padding: 10px 22px;
+    font-weight: bold;
+}
+
+.footer-contact-section .contact-btn:hover {
+    background-color: white;
+    color: #29465b;
+}
+
+.contact-section .form-label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.contact-section .form-control {
+    border: 1px solid #AEBFCB;
+    border-radius: 6px;
+    padding: 11px;
+    font-size: 14px;
+    background-color: #FFFFFF;
+}
+
+.contact-section .form-control:focus {
+    border-color: #647786;
+    box-shadow: 0 0 5px rgba(100, 119, 134, 0.3);
+}
+
+.contact-btn {
+    background-color: #647786;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+}
+
+.contact-btn:hover {
+    background-color: lightblue;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
